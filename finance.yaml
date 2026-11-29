@@ -3,7 +3,7 @@
 # SOURCE: https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/stripe
 # SOURCE: https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/squareup
 # CUSTOM: custom/finance.txt
-# TOTAL: 350
+# TOTAL: 354
 payload:
   - DOMAIN-SUFFIX,account-paypal.info
   - DOMAIN-SUFFIX,account-paypal.net
@@ -355,3 +355,7 @@ payload:
   - DOMAIN-KEYWORD,kraken
   - PROCESS-NAME,com.kraken.invest.app
   - PROCESS-NAME,com.kraken.trade
+  - DOMAIN-SUFFIX,revolut.com
+  - DOMAIN-SUFFIX,revolut.me
+  - DOMAIN-KEYWORD,revolut
+  - PROCESS-NAME,com.revolut.revolut

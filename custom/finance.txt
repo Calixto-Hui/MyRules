@@ -104,3 +104,9 @@ DOMAIN-SUFFIX,krak.app
 DOMAIN-KEYWORD,kraken
 PROCESS-NAME,com.kraken.invest.app
 PROCESS-NAME,com.kraken.trade
+
+# Revolut（美国账户；全球共用一个 App 和域名）
+DOMAIN-SUFFIX,revolut.com
+DOMAIN-SUFFIX,revolut.me
+DOMAIN-KEYWORD,revolut
+PROCESS-NAME,com.revolut.revolut
