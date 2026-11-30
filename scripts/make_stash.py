@@ -41,7 +41,7 @@ ICONS = {
     "流媒体": "Streaming", "TikTok": "TikTok", "美国金融": "PayPal", "Wise": "Bypass",
     "Blued": "Rainbow", "LGBT应用": "Rainbow_1", "LINE": "Line", "X": "X",
     "微信": "WeChat", "小红书": "Domestic", "抖音": "TikTok_1",
-    "英国金融": "United_Kingdom", "中建集团": "China_Map", "国内流媒体": "DomesticMedia",
+    "英国金融": "United_Kingdom", "中建集团": "China_Map", "国内流媒体": "DomesticMedia", "中国大陆网站": "China",
     "谷歌服务": "Google", "苹果服务": "Apple", "漏网之鱼": "Final",
     "香港节点": "Hong_Kong", "台湾节点": "Taiwan", "日本节点": "Japan",
     "新加坡节点": "Singapore", "韩国节点": "Korea", "美国节点": "United_States",

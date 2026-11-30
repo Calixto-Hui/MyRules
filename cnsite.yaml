@@ -1,0 +1,5 @@
+# NAME: 中国大陆网站（屏蔽境外 IP 的政府/公共服务网站，如住建部四库一平台）
+# CUSTOM: custom/cnsite.txt
+# TOTAL: 1
+payload:
+  - DOMAIN-SUFFIX,mohurd.gov.cn

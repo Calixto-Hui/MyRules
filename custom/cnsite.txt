@@ -1,0 +1,3 @@
+# 只允许中国大陆 IP 访问的网站（政府、公共服务等），走中国大陆节点
+# 住建部（含全国建筑市场监管公共服务平台 jzsc.mohurd.gov.cn「四库一平台」）
+DOMAIN-SUFFIX,mohurd.gov.cn

@@ -57,6 +57,7 @@ RULES = {
         f"{BM}/XiaoHongShu/XiaoHongShu.yaml",
         f"{V2FLY}/xiaohongshu",
     ]),
+    "cnsite": ("中国大陆网站（屏蔽境外 IP 的政府/公共服务网站，如住建部四库一平台）", []),
     "chinamedia": ("国内流媒体（爱奇艺 / 优酷 / 腾讯视频 / 芒果TV / B站 / 央视 / QQ音乐 / 网易云音乐等）",
                    [f"{BM}/ChinaMedia/ChinaMedia_No_Resolve.yaml"]),
     "usshop": ("美国购物（Target、Best Buy、Walmart、Costco、Home Depot 等风控严的零售商）", []),
