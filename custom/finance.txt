@@ -110,3 +110,6 @@ DOMAIN-SUFFIX,revolut.com
 DOMAIN-SUFFIX,revolut.me
 DOMAIN-KEYWORD,revolut
 PROCESS-NAME,com.revolut.revolut
+
+# Credit.com（免费信用分查询）
+DOMAIN-SUFFIX,credit.com
