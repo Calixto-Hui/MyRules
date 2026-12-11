@@ -1,6 +1,6 @@
 # NAME: 美国购物（Target、Best Buy、Walmart、Costco、Home Depot 等风控严的零售商）
 # CUSTOM: custom/usshop.txt
-# TOTAL: 94
+# TOTAL: 96
 payload:
   - DOMAIN-SUFFIX,target.com
   - DOMAIN-SUFFIX,targetimg1.com
@@ -74,6 +74,8 @@ payload:
   - DOMAIN-KEYWORD,cardcash
   - DOMAIN-SUFFIX,rakuten.com
   - DOMAIN-SUFFIX,ebates.com
+  - DOMAIN-SUFFIX,rakuten-static.com
+  - DOMAIN,rat.rakuten.co.jp
   - DOMAIN-SUFFIX,topcashback.com
   - DOMAIN-SUFFIX,befrugal.com
   - DOMAIN-SUFFIX,mrrebates.com

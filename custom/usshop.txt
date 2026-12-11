@@ -94,6 +94,9 @@ DOMAIN-KEYWORD,cardcash
 # 购物返现 / 优惠券（从「美国金融」挪过来的 Rakuten 也在这里）
 DOMAIN-SUFFIX,rakuten.com
 DOMAIN-SUFFIX,ebates.com
+# Rakuten 美国站也会加载这两个全球共用的资源/统计域名，不加会一半直连沙特
+DOMAIN-SUFFIX,rakuten-static.com
+DOMAIN,rat.rakuten.co.jp
 DOMAIN-SUFFIX,topcashback.com
 DOMAIN-SUFFIX,befrugal.com
 DOMAIN-SUFFIX,mrrebates.com
