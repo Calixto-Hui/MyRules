@@ -6,3 +6,8 @@ DOMAIN-SUFFIX,manusvm.computer
 PROCESS-NAME,ai.manus.agents
 # FingerprintJS 设备指纹，Manus 登录风控会用；要跟 Manus 走同一个 IP
 DOMAIN-SUFFIX,fpjs.io
+
+# Cue by Manus（个人 Agent App，cue.im）；Mac 版进程名
+DOMAIN-SUFFIX,cue.im
+PROCESS-NAME,Cue
+PROCESS-NAME,Cue Helper

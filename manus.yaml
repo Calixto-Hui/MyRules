@@ -2,7 +2,7 @@
 # SOURCE: https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/clash/manus.yaml
 # SOURCE: https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/manus
 # CUSTOM: custom/manus.txt
-# TOTAL: 6
+# TOTAL: 9
 payload:
   - DOMAIN-SUFFIX,manus.im
   - DOMAIN-SUFFIX,manuscdn.com
@@ -10,3 +10,6 @@ payload:
   - DOMAIN-SUFFIX,manusvm.computer
   - PROCESS-NAME,ai.manus.agents
   - DOMAIN-SUFFIX,fpjs.io
+  - DOMAIN-SUFFIX,cue.im
+  - PROCESS-NAME,Cue
+  - PROCESS-NAME,Cue Helper
