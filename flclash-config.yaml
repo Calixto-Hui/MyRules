@@ -226,20 +226,25 @@ proxy-groups:
     proxies: [DIRECT, 节点选择, 香港节点, 台湾节点, 日本节点, 新加坡节点, 韩国节点, 美国节点, 英国节点, 德国节点, 中国大陆节点, 全部节点]
 
   # 国家/地区（按节点名自动归类，测速选最快）
-  - name: 香港节点
-    <<: *auto
+  - name: 香港节点   # 手动选择，不自动测速
+    type: select
+    use: [TAG-GLOBAL, EdNovas]  # 删掉机场时这里也要同步删
     filter: "港|HK|Hong Kong|HongKong|🇭🇰"
-  - name: 台湾节点
-    <<: *auto
+  - name: 台湾节点   # 手动选择，不自动测速
+    type: select
+    use: [TAG-GLOBAL, EdNovas]  # 删掉机场时这里也要同步删
     filter: "台|TW|Taiwan|🇹🇼"
-  - name: 日本节点
-    <<: *auto
+  - name: 日本节点   # 手动选择，不自动测速
+    type: select
+    use: [TAG-GLOBAL, EdNovas]  # 删掉机场时这里也要同步删
     filter: "日本|东京|大阪|JP|Japan|🇯🇵"
-  - name: 新加坡节点
-    <<: *auto
+  - name: 新加坡节点   # 手动选择，不自动测速
+    type: select
+    use: [TAG-GLOBAL, EdNovas]  # 删掉机场时这里也要同步删
     filter: "新加坡|狮城|SG|Singapore|🇸🇬"
-  - name: 韩国节点
-    <<: *auto
+  - name: 韩国节点   # 手动选择，不自动测速
+    type: select
+    use: [TAG-GLOBAL, EdNovas]  # 删掉机场时这里也要同步删
     filter: "韩|首尔|KR|Korea|🇰🇷"
   - name: 美国节点   # 手动选择，不自动测速
     type: select
@@ -249,11 +254,13 @@ proxy-groups:
     type: select
     use: [TAG-GLOBAL, EdNovas]  # 删掉机场时这里也要同步删
     filter: "英国|伦敦|UK|GB|United Kingdom|🇬🇧"
-  - name: 德国节点
-    <<: *auto
+  - name: 德国节点   # 手动选择，不自动测速
+    type: select
+    use: [TAG-GLOBAL, EdNovas]  # 删掉机场时这里也要同步删
     filter: "德国|法兰克福|DE|Germany|🇩🇪"
-  - name: 中国大陆节点
-    <<: *auto
+  - name: 中国大陆节点   # 手动选择，不自动测速
+    type: select
+    use: [TAG-GLOBAL, EdNovas]  # 删掉机场时这里也要同步删
     filter: "中国|大陆|回国|国内|北京|上海|广州|深圳|杭州|成都|CN|China|🇨🇳"
     exclude-filter: "港|台|澳|HK|TW|MO|Hong Kong|Taiwan|Macao|Macau"
 
