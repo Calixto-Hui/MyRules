@@ -14,6 +14,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: update-rules   # 同一时间只跑一个，避免两次运行互相冲突
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -41,5 +45,6 @@ jobs:
             echo "规则没有变化"
           else
             git commit -m "自动更新规则 $(date -u +%Y-%m-%d)"
-            git push
+            git pull --rebase origin main   # 推送前先合并远端的新提交，避免和手动推送撞车
+  git push
           fi
