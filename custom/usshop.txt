@@ -122,3 +122,6 @@ DOMAIN,amazon.com
 DOMAIN,www.amazon.com
 DOMAIN,smile.amazon.com
 DOMAIN,fls-na.amazon.com
+
+# T-Mobile Tuesdays（含抽奖免费参与入口 amoe.t-mobiletuesdays.com，仅限美国）
+DOMAIN-SUFFIX,t-mobiletuesdays.com
