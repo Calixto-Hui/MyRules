@@ -48,6 +48,7 @@ payload:
   - DOMAIN-SUFFIX,antigravity-unleash.goog
   - DOMAIN-SUFFIX,flow.google
   - DOMAIN-SUFFIX,flow.google.com
+  - DOMAIN-SUFFIX,g.ai
   - DOMAIN-SUFFIX,geller-pa.googleapis.com
   - DOMAIN-SUFFIX,gemini.gstatic.com
   - DOMAIN-SUFFIX,gemma.ai
@@ -65,4 +66,3 @@ payload:
   - DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
   - DOMAIN-SUFFIX,stitch.withgoogle.com
   - DOMAIN,ai.google.dev
-  - DOMAIN-SUFFIX,g.ai
