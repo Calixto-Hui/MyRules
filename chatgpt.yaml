@@ -2,7 +2,7 @@
 # SOURCE: https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/clash/openai.yaml
 # SOURCE: https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/openai
 # CUSTOM: custom/chatgpt.txt
-# TOTAL: 43
+# TOTAL: 44
 payload:
   - DOMAIN-SUFFIX,ai.com
   - DOMAIN-SUFFIX,chat.com
@@ -40,6 +40,7 @@ payload:
   - DOMAIN-SUFFIX,openaimerge.com
   - DOMAIN-SUFFIX,searchgpt.com
   - DOMAIN-REGEX,^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$
+  - DOMAIN-SUFFIX,openaifoundation.org
   - DOMAIN,openaiapi-site.azureedge.net
   - DOMAIN,openaicom.imgix.net
   - DOMAIN,o207216.ingest.sentry.io
