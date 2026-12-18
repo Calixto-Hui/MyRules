@@ -37,10 +37,10 @@ payload:
   - DOMAIN-SUFFIX,oaistatsig.com
   - DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
   - DOMAIN-SUFFIX,openai.org
+  - DOMAIN-SUFFIX,openaifoundation.org
   - DOMAIN-SUFFIX,openaimerge.com
   - DOMAIN-SUFFIX,searchgpt.com
   - DOMAIN-REGEX,^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$
-  - DOMAIN-SUFFIX,openaifoundation.org
   - DOMAIN,openaiapi-site.azureedge.net
   - DOMAIN,openaicom.imgix.net
   - DOMAIN,o207216.ingest.sentry.io
