@@ -1,6 +1,6 @@
 # NAME: 美国购物（Target、Best Buy、Walmart、Costco、Home Depot 等风控严的零售商）
 # CUSTOM: custom/usshop.txt
-# TOTAL: 98
+# TOTAL: 100
 payload:
   - DOMAIN-SUFFIX,target.com
   - DOMAIN-SUFFIX,targetimg1.com
@@ -100,3 +100,5 @@ payload:
   - DOMAIN,fls-na.amazon.com
   - DOMAIN-SUFFIX,t-mobiletuesdays.com
   - DOMAIN-SUFFIX,pirateship.com
+  - DOMAIN-SUFFIX,goshippo.com
+  - DOMAIN-SUFFIX,shippo.com

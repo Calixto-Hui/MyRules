@@ -128,3 +128,7 @@ DOMAIN-SUFFIX,t-mobiletuesdays.com
 
 # Pirate Ship（美国快递打单，USPS/UPS 折扣运费）
 DOMAIN-SUFFIX,pirateship.com
+
+# Shippo（美国快递打单，官网和后台都在 goshippo.com）
+DOMAIN-SUFFIX,goshippo.com
+DOMAIN-SUFFIX,shippo.com
