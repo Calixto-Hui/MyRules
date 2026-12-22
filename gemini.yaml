@@ -2,8 +2,9 @@
 # SOURCE: https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/clash/google-ai.yaml
 # SOURCE: https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/google-deepmind
 # CUSTOM: custom/gemini.txt
-# TOTAL: 62
+# TOTAL: 63
 payload:
+  - DOMAIN,aisandbox-pa-webchannel.clients6.google.com
   - DOMAIN-SUFFIX,ai.google.dev
   - DOMAIN-SUFFIX,ai.studio
   - DOMAIN-SUFFIX,aistudio.google.com
