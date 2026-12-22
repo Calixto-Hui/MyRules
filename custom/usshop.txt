@@ -125,3 +125,6 @@ DOMAIN,fls-na.amazon.com
 
 # T-Mobile Tuesdays（含抽奖免费参与入口 amoe.t-mobiletuesdays.com，仅限美国）
 DOMAIN-SUFFIX,t-mobiletuesdays.com
+
+# Pirate Ship（美国快递打单，USPS/UPS 折扣运费）
+DOMAIN-SUFFIX,pirateship.com
