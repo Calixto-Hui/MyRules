@@ -1,7 +1,7 @@
 # NAME: Muse (Meta AI)
 # SOURCE: https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/clash/meta-ai.yaml
 # CUSTOM: custom/muse.txt
-# TOTAL: 28
+# TOTAL: 30
 payload:
   - DOMAIN,ai.developer.meta.com
   - DOMAIN,developer.meta.com
@@ -31,3 +31,5 @@ payload:
   - DOMAIN-SUFFIX,fbsbx.com
   - DOMAIN-SUFFIX,fbpigeon.com
   - DOMAIN-SUFFIX,fb.com
+  - DOMAIN-SUFFIX,instagram.com
+  - DOMAIN-SUFFIX,cdninstagram.com
