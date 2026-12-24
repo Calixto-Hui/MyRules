@@ -103,6 +103,21 @@ proxy-groups:
   - 中国大陆节点
   - 全部节点
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Facebook.png
+- name: Instagram
+  type: select
+  proxies:
+  - 美国节点
+  - 节点选择
+  - 香港节点
+  - 台湾节点
+  - 日本节点
+  - 新加坡节点
+  - 韩国节点
+  - 英国节点
+  - 德国节点
+  - 全部节点
+  - DIRECT
+  icon: https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/instagram.png
 - name: Muse
   type: select
   proxies:
@@ -560,6 +575,13 @@ rule-providers:
     url: https://raw.githubusercontent.com/Calixto-Hui/MyRules/main/gemini.yaml
     path: ./ruleset/gemini.yaml
     interval: 86400
+  instagram:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/Calixto-Hui/MyRules/main/instagram.yaml
+    path: ./ruleset/instagram.yaml
+    interval: 86400
   muse:
     type: http
     behavior: classical
@@ -711,6 +733,7 @@ rules:
 - IP-CIDR,100.64.0.0/10,DIRECT,no-resolve
 - IP-CIDR6,fe80::/10,DIRECT,no-resolve
 - RULE-SET,whatsapp,WhatsApp
+- RULE-SET,instagram,Instagram
 - RULE-SET,muse,Muse
 - RULE-SET,manus,Manus
 - RULE-SET,finance,美国金融

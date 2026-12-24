@@ -1,0 +1,9 @@
+# Instagram 和 Threads（含图片视频 CDN、短链接）；安卓 App 按包名
+DOMAIN-SUFFIX,instagram.com
+DOMAIN-SUFFIX,cdninstagram.com
+DOMAIN-SUFFIX,ig.me
+DOMAIN-SUFFIX,instagr.am
+DOMAIN-SUFFIX,threads.net
+DOMAIN-SUFFIX,threads.com
+PROCESS-NAME,com.instagram.android
+PROCESS-NAME,com.instagram.barcelona

@@ -20,6 +20,7 @@ VPSDANCE = "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules
 RULES = {
     "whatsapp": ("WhatsApp（含 App 进程，放在 Muse 前面，保证整个 App 走同一个出口）",
                  [f"{BM}/Whatsapp/Whatsapp_No_Resolve.yaml"]),
+    "instagram": ("Instagram / Threads", []),
     "muse": ("Muse (Meta AI)", [f"{VPSDANCE}/meta-ai.yaml"]),
     "manus": ("Manus AI 智能体", [
         f"{VPSDANCE}/manus.yaml",
@@ -76,7 +77,7 @@ RULES = {
     ]),
 }
 
-EXCLUDE = {"ai": ["muse", "manus", "claude", "chatgpt", "gemini"], "x": ["ai", "claude", "chatgpt", "gemini"]}
+EXCLUDE = {"muse": ["instagram"], "ai": ["muse", "manus", "claude", "chatgpt", "gemini"], "x": ["ai", "claude", "chatgpt", "gemini"]}
 # 共用的剔除清单：上游把通用第三方服务（sentry、stripe 等）也算进各家 AI，这里统一剔除
 EXCLUDE_FILES = {"claude": ["ai.exclude"], "chatgpt": ["ai.exclude"], "gemini": ["ai.exclude"]}
 

@@ -1,4 +1,4 @@
-# Muse 补充域名（上游 VPSDance meta-ai 没收录的，含 Facebook/Instagram 登录相关）
+# Muse 补充域名（上游 VPSDance meta-ai 没收录的，含 Facebook 登录相关；Instagram 已单独分流）
 # 每行一条，格式：类型,域名
 DOMAIN-SUFFIX,museai.com
 DOMAIN-SUFFIX,meta.com
@@ -16,5 +16,3 @@ DOMAIN-SUFFIX,fbcdn.net
 DOMAIN-SUFFIX,fbsbx.com
 DOMAIN-SUFFIX,fbpigeon.com
 DOMAIN-SUFFIX,fb.com
-DOMAIN-SUFFIX,instagram.com
-DOMAIN-SUFFIX,cdninstagram.com

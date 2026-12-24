@@ -6,7 +6,8 @@
 
 | 文件 | 内容 | 条数 | 来源 |
 |---|---|---|---|
-| muse.yaml | Muse（Meta AI，含 Facebook / Instagram 登录） | 29 | VPSDance/ai-proxy-rules、juner922/muse-loon-rules、v2fly |
+| instagram.yaml | Instagram / Threads（含安卓 App 进程） | 8 | 自行整理 |
+| muse.yaml | Muse（Meta AI，含 Facebook 登录） | 28 | VPSDance/ai-proxy-rules、juner922/muse-loon-rules、v2fly |
 | manus.yaml | Manus AI 智能体（含 manus.space、Cue by Manus、App 进程） | 9 | VPSDance/ai-proxy-rules、v2fly、自行补充 |
 | usshop.yaml | 美国购物：亚马逊美国站、Target、Best Buy、Walmart、Costco 等零售商，CardCash 等礼品卡平台，Rakuten、TopCashback 等返现网站 | 100 | 自行整理 |
 | claude.yaml | Claude（Anthropic） | 43 | VPSDance + v2fly |
@@ -76,7 +77,7 @@ rules:
 
 ## 建议的规则顺序
 
-whatsapp → muse → manus → finance → ukfinance → usshop → claude → chatgpt → gemini → ai → x → wise → blued → lgbt → wechat → xiaohongshu → douyin → cnsite → chinamedia → cscec → line → tiktok → streaming → google → apple
+whatsapp → instagram → muse → manus → finance → ukfinance → usshop → claude → chatgpt → gemini → ai → x → wise → blued → lgbt → wechat → xiaohongshu → douyin → cnsite → chinamedia → cscec → line → tiktok → streaming → google → apple
 
 YouTube 已经并入 google.yaml，跟谷歌服务走同一个节点。
 

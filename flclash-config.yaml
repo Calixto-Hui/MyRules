@@ -125,6 +125,10 @@ proxy-groups:
     type: select
     proxies: [DIRECT, 节点选择, 美国节点, 英国节点, 香港节点, 台湾节点, 日本节点, 新加坡节点, 韩国节点, 德国节点, 中国大陆节点, 全部节点]
 
+  - name: Instagram   # 默认跟 Muse 一样走美国；用 Instagram 账号登录 Muse 时，两个分组最好选同一个出口
+    type: select
+    proxies: [美国节点, 节点选择, 香港节点, 台湾节点, 日本节点, 新加坡节点, 韩国节点, 英国节点, 德国节点, 全部节点, DIRECT]
+
   - name: Muse
     type: select
     proxies: [美国节点, 节点选择, 香港节点, 台湾节点, 日本节点, 新加坡节点, 韩国节点, 英国节点, 德国节点, 中国大陆节点, 全部节点, DIRECT]
@@ -301,6 +305,13 @@ rule-providers:
     url: "https://raw.githubusercontent.com/Calixto-Hui/MyRules/main/gemini.yaml"
     path: ./ruleset/gemini.yaml
     interval: 86400
+  instagram:
+    type: http
+    behavior: classical
+    format: yaml
+    url: "https://raw.githubusercontent.com/Calixto-Hui/MyRules/main/instagram.yaml"
+    path: ./ruleset/instagram.yaml
+    interval: 86400
   muse:
     type: http
     behavior: classical
@@ -447,6 +458,7 @@ rules:
   - GEOSITE,private,DIRECT
   - GEOIP,private,DIRECT,no-resolve
   - RULE-SET,whatsapp,WhatsApp
+  - RULE-SET,instagram,Instagram
   - RULE-SET,muse,Muse
   - RULE-SET,manus,Manus
   - RULE-SET,finance,美国金融
