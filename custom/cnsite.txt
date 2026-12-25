@@ -10,3 +10,5 @@ DOMAIN-SUFFIX,sjzrc.net.cn
 
 # 河北人才网（hbrc.com.cn）
 DOMAIN-SUFFIX,hbrc.com.cn
+# tfryb.com
+DOMAIN-SUFFIX,tfryb.com
