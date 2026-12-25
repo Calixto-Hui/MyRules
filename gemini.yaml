@@ -2,7 +2,7 @@
 # SOURCE: https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/clash/google-ai.yaml
 # SOURCE: https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/google-deepmind
 # CUSTOM: custom/gemini.txt
-# TOTAL: 63
+# TOTAL: 73
 payload:
   - DOMAIN,aisandbox-pa-webchannel.clients6.google.com
   - DOMAIN-SUFFIX,ai.google.dev
@@ -66,4 +66,14 @@ payload:
   - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
   - DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
   - DOMAIN-SUFFIX,stitch.withgoogle.com
-  - DOMAIN,ai.google.dev
+  - DOMAIN-SUFFIX,ai.dev
+  - DOMAIN,alkalimakersuiteapplets.pa.clients.google.com
+  - DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com
+  - DOMAIN,geller-pa.googleapis.com
+  - DOMAIN,generativelanguage.googleapis.com
+  - DOMAIN,proactivebackend-pa.googleapis.com
+  - DOMAIN,robinfrontend-pa.googleapis.com
+  - DOMAIN,aicode.googleapis.com
+  - DOMAIN,aida.googleapis.com
+  - DOMAIN,labstailwind.pa.googleapis.com
+  - DOMAIN,aisandbox-pa.googleapis.com
