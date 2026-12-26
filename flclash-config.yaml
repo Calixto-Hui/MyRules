@@ -60,6 +60,10 @@ dns:
   nameserver:
     - https://1.1.1.1/dns-query
     - https://dns.google/dns-query
+  # claude.ai 在个别网络下用加密 DNS 查不到 IP（直连时报 couldn't find ip），
+  # 改用系统 DNS（跟关掉代理时一样），再加 Cloudflare 兜底
+  nameserver-policy:
+    "+.claude.ai": [system, https://1.1.1.1/dns-query]
 
 # ---------- 机场订阅（链接由覆写脚本 flclash-script.js 填入）----------
 # 有几个机场就留几个，把 url 换成各自的订阅链接；用不到的整段删掉
