@@ -1,9 +1,8 @@
 # NAME: AI 工具（ChatGPT / Claude / Gemini / Grok / Perplexity / Copilot 等，不含 Muse、Manus）
 # SOURCE: https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/clash/global.yaml
 # CUSTOM: custom/ai.txt
-# TOTAL: 331
+# TOTAL: 332
 payload:
-  - DOMAIN-KEYWORD,dreamina
   - DOMAIN-SUFFIX,302.ai
   - DOMAIN-SUFFIX,agentclientprotocol.com
   - DOMAIN-SUFFIX,firefly.adobe.com
@@ -153,6 +152,7 @@ payload:
   - DOMAIN-SUFFIX,gamma.app
   - DOMAIN-SUFFIX,genspark.ai
   - DOMAIN,labs.google
+  - DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
   - DOMAIN-SUFFIX,flowmusic.app
   - DOMAIN-SUFFIX,producer.ai
   - DOMAIN-SUFFIX,riffusion.com
@@ -334,3 +334,4 @@ payload:
   - DOMAIN-SUFFIX,spicywriter.com
   - DOMAIN-SUFFIX,talkai.info
   - DOMAIN-SUFFIX,undetectable.ai
+  - DOMAIN-KEYWORD,dreamina
