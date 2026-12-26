@@ -76,8 +76,6 @@ HEADER = """\
 
 def convert(cfg):
     out = {k: v for k, v in cfg.items() if k not in DROP_TOP}
-    # nameserver-policy 里的 system 是给 Mac 上 FlClash 用的，Stash 不带
-    out.get("dns", {}).pop("nameserver-policy", None)
 
     for p in out.get("proxy-providers", {}).values():
         for k in ("override", "health-check", "type"):
