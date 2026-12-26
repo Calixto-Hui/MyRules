@@ -1,0 +1,12 @@
+# Dreamina（CapCut 旗下 AI 生图/视频）：网页、接口、登录和图片 CDN；关键词兜底其他 dreamina 子域名
+DOMAIN-KEYWORD,dreamina
+DOMAIN-SUFFIX,dreamina.capcut.com
+DOMAIN,commerce-api-sg.capcut.com
+DOMAIN,edit-api-sg.capcut.com
+DOMAIN,frontier-sg.capcut.com
+DOMAIN,p16-dreamina-sign-sg.ibyteimg.com
+DOMAIN,p16-seeyou-sg.ibyteimg.com
+DOMAIN,p19-dreamina-sign-sg.ibyteimg.com
+DOMAIN,sf16-web-login-neutral.capcutstatic.com
+DOMAIN,sf16-web-tos-buz.capcutstatic.com
+DOMAIN,v16-cc.capcut.com

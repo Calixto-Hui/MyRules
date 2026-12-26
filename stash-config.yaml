@@ -171,6 +171,21 @@ proxy-groups:
   - 全部节点
   - DIRECT
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/ChatGPT.png
+- name: Dreamina
+  type: select
+  proxies:
+  - 美国节点
+  - 节点选择
+  - 香港节点
+  - 台湾节点
+  - 日本节点
+  - 新加坡节点
+  - 韩国节点
+  - 英国节点
+  - 德国节点
+  - 全部节点
+  - DIRECT
+  icon: https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/jianying.png
 - name: AI工具
   type: select
   proxies:
@@ -560,6 +575,13 @@ rule-providers:
     url: https://raw.githubusercontent.com/Calixto-Hui/MyRules/main/gemini.yaml
     path: ./ruleset/gemini.yaml
     interval: 86400
+  dreamina:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/Calixto-Hui/MyRules/main/dreamina.yaml
+    path: ./ruleset/dreamina.yaml
+    interval: 86400
   muse:
     type: http
     behavior: classical
@@ -719,6 +741,7 @@ rules:
 - RULE-SET,claude,Claude
 - RULE-SET,chatgpt,ChatGPT
 - RULE-SET,gemini,谷歌服务
+- RULE-SET,dreamina,Dreamina
 - RULE-SET,ai,AI工具
 - RULE-SET,x,X
 - RULE-SET,wise,Wise

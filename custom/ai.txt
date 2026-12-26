@@ -1,4 +1,2 @@
 # AI 工具补充域名（上游 VPSDance 没收录的）
 # 每行一条，格式：类型,域名
-# Dreamina（CapCut 旗下 AI 生图/视频），关键词兜底其他 dreamina 子域名和图片 CDN
-DOMAIN-KEYWORD,dreamina
