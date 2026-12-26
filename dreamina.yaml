@@ -1,6 +1,6 @@
 # NAME: Dreamina（CapCut AI 生图/视频）
 # CUSTOM: custom/dreamina.txt
-# TOTAL: 11
+# TOTAL: 14
 payload:
   - DOMAIN-KEYWORD,dreamina
   - DOMAIN-SUFFIX,dreamina.capcut.com
@@ -13,3 +13,6 @@ payload:
   - DOMAIN,sf16-web-login-neutral.capcutstatic.com
   - DOMAIN,sf16-web-tos-buz.capcutstatic.com
   - DOMAIN,v16-cc.capcut.com
+  - DOMAIN-SUFFIX,capcut.com
+  - DOMAIN-SUFFIX,capcutstatic.com
+  - DOMAIN-SUFFIX,capcutapi.com

@@ -10,3 +10,7 @@ DOMAIN,p19-dreamina-sign-sg.ibyteimg.com
 DOMAIN,sf16-web-login-neutral.capcutstatic.com
 DOMAIN,sf16-web-tos-buz.capcutstatic.com
 DOMAIN,v16-cc.capcut.com
+# CapCut 整站（剪辑和 Dreamina 共用账号、接口），排在 TikTok 前面
+DOMAIN-SUFFIX,capcut.com
+DOMAIN-SUFFIX,capcutstatic.com
+DOMAIN-SUFFIX,capcutapi.com
