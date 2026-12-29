@@ -2,9 +2,12 @@
 # SOURCE: https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/clash/google-ai.yaml
 # SOURCE: https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/google-deepmind
 # CUSTOM: custom/gemini.txt
-# TOTAL: 68
+# TOTAL: 74
 payload:
   - DOMAIN,aisandbox-pa-webchannel.clients6.google.com
+  - DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
+  - DOMAIN,jetski-webchannel.googleapis.com
+  - DOMAIN,lh3.googleusercontent.com
   - DOMAIN-SUFFIX,ai.google.dev
   - DOMAIN-SUFFIX,ai.studio
   - DOMAIN-SUFFIX,aistudio.google.com
@@ -21,6 +24,8 @@ payload:
   - DOMAIN-SUFFIX,notebooklm.google.com
   - PROCESS-NAME,Antigravity
   - PROCESS-NAME,Antigravity.exe
+  - PROCESS-NAME,agy
+  - PROCESS-NAME,agy.exe
   - PROCESS-NAME,antigravity
   - DOMAIN,aicode.clients.google.com
   - DOMAIN,aicode.clients6.google.com
@@ -72,3 +77,4 @@ payload:
   - DOMAIN-SUFFIX,stitch.google.com
   - DOMAIN-SUFFIX,stitch.withgoogle.com
   - DOMAIN,generativelanguage.googleapis.com
+  - DOMAIN-SUFFIX,google.ai
