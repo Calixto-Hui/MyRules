@@ -12,3 +12,5 @@ DOMAIN-SUFFIX,sjzrc.net.cn
 DOMAIN-SUFFIX,hbrc.com.cn
 # tfryb.com
 DOMAIN-SUFFIX,tfryb.com
+# 阿里云
+DOMAIN-SUFFIX,aliyun.com
