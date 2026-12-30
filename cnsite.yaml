@@ -1,6 +1,6 @@
 # NAME: 中国大陆网站（屏蔽境外 IP 的政府/公共服务网站，如住建部四库一平台）
 # CUSTOM: custom/cnsite.txt
-# TOTAL: 6
+# TOTAL: 7
 payload:
   - DOMAIN-SUFFIX,gov.cn
   - DOMAIN-SUFFIX,igjj.ccb.com
@@ -8,3 +8,4 @@ payload:
   - DOMAIN-SUFFIX,hbrc.com.cn
   - DOMAIN-SUFFIX,tfryb.com
   - DOMAIN-SUFFIX,aliyun.com
+  - DOMAIN-SUFFIX,tianyancha.com
