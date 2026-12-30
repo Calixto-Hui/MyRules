@@ -16,3 +16,11 @@ DOMAIN-SUFFIX,tfryb.com
 DOMAIN-SUFFIX,aliyun.com
 # 天眼查
 DOMAIN-SUFFIX,tianyancha.com
+# 阿里云 / 万网：接口、登录、静态资源、统计，以及万网旧域名（net.cn 只加主站，不影响其他 .net.cn 网站）
+DOMAIN-SUFFIX,aliyuncs.com
+DOMAIN-SUFFIX,alibabacloud.com
+DOMAIN-SUFFIX,alicdn.com
+DOMAIN-SUFFIX,mmstat.com
+DOMAIN-SUFFIX,hichina.com
+DOMAIN,net.cn
+DOMAIN,www.net.cn
