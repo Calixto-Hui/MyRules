@@ -1,6 +1,6 @@
 # NAME: 中国大陆网站（屏蔽境外 IP 的政府/公共服务网站，如住建部四库一平台）
 # CUSTOM: custom/cnsite.txt
-# TOTAL: 14
+# TOTAL: 20
 payload:
   - DOMAIN-SUFFIX,gov.cn
   - DOMAIN-SUFFIX,igjj.ccb.com
@@ -16,3 +16,9 @@ payload:
   - DOMAIN-SUFFIX,hichina.com
   - DOMAIN,net.cn
   - DOMAIN,www.net.cn
+  - DOMAIN-SUFFIX,pangolin-sdk-toutiao.com
+  - DOMAIN-SUFFIX,pangolin-sdk-toutiao1.com
+  - DOMAIN-SUFFIX,pglstatp-toutiao.com
+  - DOMAIN-SUFFIX,ctobsnssdk.com
+  - DOMAIN-SUFFIX,bytescm.com
+  - DOMAIN-SUFFIX,volces.com

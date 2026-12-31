@@ -24,3 +24,10 @@ DOMAIN-SUFFIX,mmstat.com
 DOMAIN-SUFFIX,hichina.com
 DOMAIN,net.cn
 DOMAIN,www.net.cn
+# 穿山甲（巨量引擎广告 SDK）、字节火山引擎：国内 App 接广告/云服务用
+DOMAIN-SUFFIX,pangolin-sdk-toutiao.com
+DOMAIN-SUFFIX,pangolin-sdk-toutiao1.com
+DOMAIN-SUFFIX,pglstatp-toutiao.com
+DOMAIN-SUFFIX,ctobsnssdk.com
+DOMAIN-SUFFIX,bytescm.com
+DOMAIN-SUFFIX,volces.com

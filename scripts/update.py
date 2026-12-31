@@ -77,7 +77,7 @@ RULES = {
     ]),
 }
 
-EXCLUDE = {"ai": ["dreamina", "muse", "manus", "claude", "chatgpt", "gemini"], "x": ["ai", "claude", "chatgpt", "gemini"]}
+EXCLUDE = {"ai": ["cnsite", "dreamina", "muse", "manus", "claude", "chatgpt", "gemini"], "x": ["ai", "claude", "chatgpt", "gemini"]}
 # 共用的剔除清单：上游把通用第三方服务（sentry、stripe 等）也算进各家 AI，这里统一剔除
 EXCLUDE_FILES = {"claude": ["ai.exclude"], "chatgpt": ["ai.exclude"], "gemini": ["ai.exclude"]}
 

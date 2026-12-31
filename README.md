@@ -13,7 +13,7 @@
 | chatgpt.yaml | ChatGPT / OpenAI | 39 | VPSDance + v2fly |
 | gemini.yaml | Gemini / Google AI（走谷歌服务分组） | 55 | VPSDance + v2fly |
 | dreamina.yaml | Dreamina / CapCut（AI 生图视频和剪辑） | 14 | VPSDance/ai-proxy-rules（从 AI 拆出） |
-| ai.yaml | 其他 AI 工具：Grok、Perplexity、Copilot、Cursor、Midjourney 等 100 多个（不含 Muse、Manus） | 321 | VPSDance/ai-proxy-rules |
+| ai.yaml | 其他 AI 工具：Grok、Perplexity、Copilot、Cursor、Midjourney 等 100 多个（不含 Muse、Manus） | 351 | VPSDance/ai-proxy-rules |
 | ukfinance.yaml | 英国金融：Marriott Bonvoy 借记卡（Currensea）、Aiia 开放银行 | 6 | 自行整理 |
 | x.yaml | X（原 Twitter），含安卓 App 进程（Grok 归 AI工具） | 33 | blackmatrix7/ios_rule_script |
 | wise.yaml | Wise 国际汇款（原 TransferWise） | 2 | v2fly/domain-list-community |
@@ -22,7 +22,7 @@
 | lgbt.yaml | Grindr、Hornet、Jack'd、Scruff、Romeo、Taimi、HER | 12 | 自行整理 |
 | streaming.yaml | Netflix、Disney+、HBO、Prime Video、Spotify | 1424 | blackmatrix7/ios_rule_script |
 | douyin.yaml | 抖音（含火山版、汽水音乐、西瓜视频、今日头条） | 78 | blackmatrix7/ios_rule_script、v2fly |
-| cnsite.yaml | 中国大陆网站：所有中国政府网站 gov.cn（含住建部四库一平台）、建行公积金、石家庄人才网、河北人才网、阿里云/万网、天眼查 | 14 | 自行整理 |
+| cnsite.yaml | 中国大陆网站：所有中国政府网站 gov.cn（含住建部四库一平台）、建行公积金、石家庄人才网、河北人才网、阿里云/万网、天眼查、穿山甲广告 SDK、火山引擎 | 20 | 自行整理 |
 | chinamedia.yaml | 国内流媒体：爱奇艺、优酷、腾讯视频、芒果TV、B站、央视、QQ音乐、网易云音乐等 | 412 | blackmatrix7/ios_rule_script |
 | cscec.yaml | 中建集团（cscec.com、chinaconstruction.com） | 2 | 自行整理 |
 | xiaohongshu.yaml | 小红书（含 RedNote） | 11 | blackmatrix7/ios_rule_script、v2fly |
