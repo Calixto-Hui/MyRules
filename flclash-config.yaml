@@ -234,39 +234,47 @@ proxy-groups:
     type: select
     use: [TAG-GLOBAL, EdNovas]  # 删掉机场时这里也要同步删
     filter: "港|HK|Hong Kong|HongKong|🇭🇰"
+    exclude-filter: "🇨🇳"   # 回国节点（如「深圳 香港中转」）出口在中国大陆，不算这个地区
   - name: 台湾节点   # 手动选择，不自动测速
     type: select
     use: [TAG-GLOBAL, EdNovas]  # 删掉机场时这里也要同步删
     filter: "台|TW|Taiwan|🇹🇼"
+    exclude-filter: "🇨🇳"   # 回国节点（如「深圳 香港中转」）出口在中国大陆，不算这个地区
   - name: 日本节点   # 手动选择，不自动测速
     type: select
     use: [TAG-GLOBAL, EdNovas]  # 删掉机场时这里也要同步删
     filter: "日本|东京|大阪|JP|Japan|🇯🇵"
+    exclude-filter: "🇨🇳"   # 回国节点（如「深圳 香港中转」）出口在中国大陆，不算这个地区
   - name: 新加坡节点   # 手动选择，不自动测速
     type: select
     use: [TAG-GLOBAL, EdNovas]  # 删掉机场时这里也要同步删
     filter: "新加坡|狮城|SG|Singapore|🇸🇬"
+    exclude-filter: "🇨🇳"   # 回国节点（如「深圳 香港中转」）出口在中国大陆，不算这个地区
   - name: 韩国节点   # 手动选择，不自动测速
     type: select
     use: [TAG-GLOBAL, EdNovas]  # 删掉机场时这里也要同步删
     filter: "韩|首尔|KR|Korea|🇰🇷"
+    exclude-filter: "🇨🇳"   # 回国节点（如「深圳 香港中转」）出口在中国大陆，不算这个地区
   - name: 美国节点   # 手动选择，不自动测速
     type: select
     use: [TAG-GLOBAL, EdNovas]  # 删掉机场时这里也要同步删
     filter: "美国|洛杉矶|圣何塞|西雅图|纽约|US|USA|United States|🇺🇸"
+    exclude-filter: "🇨🇳"   # 回国节点（如「深圳 香港中转」）出口在中国大陆，不算这个地区
   - name: 英国节点   # 手动选择，不自动测速
     type: select
     use: [TAG-GLOBAL, EdNovas]  # 删掉机场时这里也要同步删
     filter: "英国|伦敦|UK|GB|United Kingdom|🇬🇧"
+    exclude-filter: "🇨🇳"   # 回国节点（如「深圳 香港中转」）出口在中国大陆，不算这个地区
   - name: 德国节点   # 手动选择，不自动测速
     type: select
     use: [TAG-GLOBAL, EdNovas]  # 删掉机场时这里也要同步删
     filter: "德国|法兰克福|DE|Germany|🇩🇪"
+    exclude-filter: "🇨🇳"   # 回国节点（如「深圳 香港中转」）出口在中国大陆，不算这个地区
   - name: 中国大陆节点   # 手动选择，不自动测速
     type: select
     use: [TAG-GLOBAL, EdNovas]  # 删掉机场时这里也要同步删
     filter: "中国|大陆|回国|国内|北京|上海|广州|深圳|杭州|成都|CN|China|🇨🇳"
-    exclude-filter: "港|台|澳|HK|TW|MO|Hong Kong|Taiwan|Macao|Macau"
+    exclude-filter: "中国香港|中国台湾|中国澳门|🇭🇰|🇹🇼|🇲🇴|Hong Kong|Taiwan|Macao|Macau"   # 只排除出口在港澳台的；「香港中转」的回国节点保留
 
 # ---------- 规则集（来自 github.com/Calixto-Hui/MyRules）----------
 rule-providers:

@@ -481,63 +481,63 @@ proxy-groups:
   use:
   - TAG-GLOBAL
   - EdNovas
-  filter: 港|HK|Hong Kong|HongKong|🇭🇰
+  filter: ^(?!.*(🇨🇳)).*(港|HK|Hong Kong|HongKong|🇭🇰)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
 - name: 台湾节点
   type: select
   use:
   - TAG-GLOBAL
   - EdNovas
-  filter: 台|TW|Taiwan|🇹🇼
+  filter: ^(?!.*(🇨🇳)).*(台|TW|Taiwan|🇹🇼)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Taiwan.png
 - name: 日本节点
   type: select
   use:
   - TAG-GLOBAL
   - EdNovas
-  filter: 日本|东京|大阪|JP|Japan|🇯🇵
+  filter: ^(?!.*(🇨🇳)).*(日本|东京|大阪|JP|Japan|🇯🇵)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Japan.png
 - name: 新加坡节点
   type: select
   use:
   - TAG-GLOBAL
   - EdNovas
-  filter: 新加坡|狮城|SG|Singapore|🇸🇬
+  filter: ^(?!.*(🇨🇳)).*(新加坡|狮城|SG|Singapore|🇸🇬)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Singapore.png
 - name: 韩国节点
   type: select
   use:
   - TAG-GLOBAL
   - EdNovas
-  filter: 韩|首尔|KR|Korea|🇰🇷
+  filter: ^(?!.*(🇨🇳)).*(韩|首尔|KR|Korea|🇰🇷)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Korea.png
 - name: 美国节点
   type: select
   use:
   - TAG-GLOBAL
   - EdNovas
-  filter: 美国|洛杉矶|圣何塞|西雅图|纽约|US|USA|United States|🇺🇸
+  filter: ^(?!.*(🇨🇳)).*(美国|洛杉矶|圣何塞|西雅图|纽约|US|USA|United States|🇺🇸)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/United_States.png
 - name: 英国节点
   type: select
   use:
   - TAG-GLOBAL
   - EdNovas
-  filter: 英国|伦敦|UK|GB|United Kingdom|🇬🇧
+  filter: ^(?!.*(🇨🇳)).*(英国|伦敦|UK|GB|United Kingdom|🇬🇧)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/United_Kingdom.png
 - name: 德国节点
   type: select
   use:
   - TAG-GLOBAL
   - EdNovas
-  filter: 德国|法兰克福|DE|Germany|🇩🇪
+  filter: ^(?!.*(🇨🇳)).*(德国|法兰克福|DE|Germany|🇩🇪)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Germany.png
 - name: 中国大陆节点
   type: select
   use:
   - TAG-GLOBAL
   - EdNovas
-  filter: ^(?!.*(港|台|澳|HK|TW|MO|Hong Kong|Taiwan|Macao|Macau)).*(中国|大陆|回国|国内|北京|上海|广州|深圳|杭州|成都|CN|China|🇨🇳)
+  filter: ^(?!.*(中国香港|中国台湾|中国澳门|🇭🇰|🇹🇼|🇲🇴|Hong Kong|Taiwan|Macao|Macau)).*(中国|大陆|回国|国内|北京|上海|广州|深圳|杭州|成都|CN|China|🇨🇳)
   icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/China.png
 rule-providers:
   whatsapp:
