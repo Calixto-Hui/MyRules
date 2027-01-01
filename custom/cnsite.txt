@@ -12,12 +12,11 @@ DOMAIN-SUFFIX,sjzrc.net.cn
 DOMAIN-SUFFIX,hbrc.com.cn
 # tfryb.com
 DOMAIN-SUFFIX,tfryb.com
-# 阿里云
+# 阿里云（aliyuncs.com 不加：海外 App 也用阿里云海外节点的存储，比如 Cindy 国际区）
 DOMAIN-SUFFIX,aliyun.com
 # 天眼查
 DOMAIN-SUFFIX,tianyancha.com
-# 阿里云 / 万网：接口、登录、静态资源、统计，以及万网旧域名（net.cn 只加主站，不影响其他 .net.cn 网站）
-DOMAIN-SUFFIX,aliyuncs.com
+# 阿里云 / 万网：登录、静态资源、统计，以及万网旧域名（net.cn 只加主站，不影响其他 .net.cn 网站）
 DOMAIN-SUFFIX,alibabacloud.com
 DOMAIN-SUFFIX,alicdn.com
 DOMAIN-SUFFIX,mmstat.com
